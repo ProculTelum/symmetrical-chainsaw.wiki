@@ -1,0 +1,1 @@
+Welcome to the symmetrical-chainsaw wiki! This is a wiki dedicated to the Core Worlds, a sci fi universe with an in-depth look at the technology behind each of the factions. There are 4 main factions of the setting. 
