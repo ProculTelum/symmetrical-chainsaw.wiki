@@ -1,0 +1,1 @@
+A page dedicated to the weaponry of the SCS Universe.
