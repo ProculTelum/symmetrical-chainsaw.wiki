@@ -1,0 +1,1 @@
+Shiptec is a classification that covers technology such as ftl, life support, and ship foundries.
