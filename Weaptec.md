@@ -1,1 +1,1 @@
-A page dedicated to the weaponry of the SCS Universe.
+Weaptec is the classification for technology such as ship cannon, particle beams, and handguns.
