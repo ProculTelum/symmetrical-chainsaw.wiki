@@ -1,1 +1,1 @@
-A page dedicated to the defensive equipment of the SCS Universe.
+Deftec is the classification for technology such as shielding, armor, and active camouflage.
